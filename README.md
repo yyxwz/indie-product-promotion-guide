@@ -4,13 +4,13 @@
 
 ![独立开发者把产品带向不同社区](assets/cover.png)
 
-[![Channels](https://img.shields.io/badge/channels-32-f05a28)](#渠道清单)
+[![Channels](https://img.shields.io/badge/channels-45-f05a28)](#渠道清单)
 [![Last verified](https://img.shields.io/badge/last%20verified-2026--08--15-1f6f78)](#核验说明)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-2f4858)](LICENSE)
 
 做出产品只是开始。接下来还要找到第一批愿意体验的人、收集真实反馈、建立长期可搜索的产品页面，并把产品带到真正匹配的社区里。
 
-这份指南不是要求开发者逐个打卡的“流量网站大全”，而是一张可以持续更新的渠道地图。目前收录 **32 个具体渠道与社区入口**，覆盖国内产品社区、内容投稿、导航收录、海外发布平台及垂直社区。
+这份指南不是要求开发者逐个打卡的“流量网站大全”，而是一张可以持续更新的渠道地图。目前收录 **45 个具体渠道与社区入口**，覆盖国内产品社区、内容投稿、开源项目收录、海外发布平台及垂直社区。
 
 ## 怎么使用
 
@@ -21,9 +21,9 @@
 | 找第一批体验用户 | V2EX、观猹、BetaList、Show HN、r/alphaandbetausers |
 | 发布正式版本 | 小众软件、Mergeek、新趣集、Product Hunt、Uneed |
 | 获得评价与长期记录 | 观猹、趣岛、AlternativeTo、SaaSHub、G2 |
-| 通过内容介绍产品 | 有趣产品咖啡馆、UNTAG、科技爱好者周刊、DEV Community、Hashnode |
+| 通过内容介绍产品 | 少数派、掘金、思否、Indie Hackers、HackerNoon、DEV Community、Hashnode |
 | 推广移动应用 | Mergeek、r/macapps、r/iosapps、r/androidapps |
-| 推广开源或开发者工具 | V2EX、科技爱好者周刊、Dev Hunt、Show HN、r/opensource、r/selfhosted |
+| 推广开源或开发者工具 | V2EX、OSCHINA、掘金、思否、Dev Hunt、OpenAlternative、Show HN、r/opensource、r/selfhosted |
 
 标记说明：**免费**表示存在免费提交或发布方式，不代表所有增值服务免费；**付费为主**表示当前主要提交方案需要付费；**规则不一**表示需要查看具体社区的发帖规则。
 
@@ -81,6 +81,35 @@
 | 31 | Reddit · r/opensource | 开源软件 | 开源社区分享 | 免费，规则不一 | [进入社区](https://www.reddit.com/r/opensource/) |
 | 32 | Reddit · r/selfhosted | 自托管工具与服务 | 垂直社区分享 | 免费，规则不一 | [进入社区](https://www.reddit.com/r/selfhosted/) |
 
+### 国内内容与开源社区
+
+这类渠道不是用来复制产品广告的。更有效的方式，是把产品背后的问题、取舍、技术实现和真实结果写成一篇对读者本身有价值的文章。
+
+| # | 渠道 | 适合什么产品或内容 | 主要用途 | 费用 | 入口 |
+| ---: | --- | --- | --- | --- | --- |
+| 33 | 少数派 Matrix | 独立应用、数字工具、效率产品 | 产品故事、开发复盘、使用体验 | 免费 | [开始创作](https://go-post.sspai.com/matrix/hot) |
+| 34 | OSCHINA 开源软件库 | 开源项目、开发工具、技术基础设施 | 项目收录、开源社区曝光 | 免费 | [进入软件库](https://www.oschina.net/project) |
+| 35 | SegmentFault 思否 | 开发者工具、开源项目、技术产品 | 技术文章、架构复盘、实践教程 | 免费 | [查看发文与自荐规则](https://segmentfault.com/help) |
+| 36 | 人人都是产品经理 | 互联网产品、运营项目、创业产品 | 产品复盘、用户研究、增长经验 | 免费 | [查看投稿指南](https://www.woshipm.com/tougao) |
+| 37 | 掘金 | 开发者工具、开源项目、技术型产品 | 技术文章、开发复盘、实践教程 | 免费 | [进入文章编辑器](https://juejin.cn/editor/drafts/new?v=2) |
+
+少数派适合写“为什么做”和“产品如何改变了某个具体场景”；掘金与思否更重视技术细节和实践价值；人人都是产品经理适合需求、用户研究和运营复盘，但官方明确不接受软文及单纯的软件或工具推荐稿。OSCHINA 则主要面向真正开放代码和许可证的项目。
+
+### 更多海外发布与内容渠道
+
+| # | 渠道 | 适合什么产品或内容 | 主要用途 | 费用 | 入口 |
+| ---: | --- | --- | --- | --- | --- |
+| 38 | Peerlist Launchpad | SaaS、开发工具、设计工具 | 新品发布、开发者反馈 | 免费 | [进入 Launchpad](https://peerlist.io/launchpad) |
+| 39 | MicroLaunch | MVP、小型 SaaS、早期产品 | 发布、反馈、持续展示 | 免费 / 付费 | [进入产品后台](https://microlaunch.net/hq) |
+| 40 | Indie Hackers | 独立产品、SaaS、创业项目 | Build in Public、创业复盘 | 免费 | [进入社区](https://www.indiehackers.com/) |
+| 41 | HackerNoon | 技术产品、开发者工具、科技创业项目 | 英文技术文章、产品复盘 | 免费 | [创建文章草稿](https://hackernoon.com/new) |
+| 42 | OpenAlternative | 开源替代品、自托管产品、开源 SaaS | 垂直目录、替代品搜索 | 免费 | [提交产品](https://openalternative.co/submit) |
+| 43 | Fazier | SaaS、AI 工具、独立产品 | 产品发布、长期收录 | 免费 / 付费 | [提交产品](https://fazier.com/submit) |
+| 44 | Firsto | 新产品、SaaS、小型工具 | 产品发布、长期产品页 | 免费 / 付费 | [提交产品](https://firsto.co/projects/submit) |
+| 45 | AppSumo | 成熟 SaaS、商业软件、创业者工具 | 优惠合作、销售获客 | 商业合作 | [申请成为合作伙伴](https://appsumo.com/partner-apply/) |
+
+Peerlist Launchpad 和 MicroLaunch 更接近新品发布；Indie Hackers 与 HackerNoon 需要用经验和内容建立信任；OpenAlternative 只适合开源替代品。Fazier、Firsto 的免费方案可能排队或附带条件，AppSumo 则涉及折扣、分成和用户支持，不应被理解为普通的免费曝光渠道。
+
 ## 提交前准备
 
 大多数渠道都会用到以下材料：
@@ -116,4 +145,3 @@
 ## 许可
 
 本项目的文字与结构化数据采用 [Creative Commons Attribution 4.0 International](LICENSE) 许可。转载、改编或再发布时，请保留项目来源。
-
