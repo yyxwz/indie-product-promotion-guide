@@ -1,0 +1,55 @@
+name: 新增渠道
+description: 推荐一个值得独立开发者使用的新渠道
+title: "[新增渠道] "
+labels: ["new-channel"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 渠道名称
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方主页或提交入口
+      placeholder: https://example.com/submit
+    validations:
+      required: true
+  - type: textarea
+    id: suitable
+    attributes:
+      label: 适合什么产品
+      description: 请说明产品类型、阶段和主要用户。
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: 费用
+      options:
+        - 免费
+        - 免费与付费并存
+        - 付费为主
+        - 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: 提交要求或社区规则
+    validations:
+      required: true
+  - type: input
+    id: verified
+    attributes:
+      label: 最后核验日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: 补充经验（可选）
+      description: 请区分可核验事实与个人体验，不要填写账号、联系方式等敏感信息。
+

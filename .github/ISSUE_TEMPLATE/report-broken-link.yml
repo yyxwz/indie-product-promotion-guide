@@ -1,0 +1,45 @@
+name: 报告失效或规则变化
+description: 报告链接失效、费用变化、停止收录或社区规则变化
+title: "[渠道更新] "
+labels: ["channel-update"]
+body:
+  - type: input
+    id: channel
+    attributes:
+      label: 渠道名称
+    validations:
+      required: true
+  - type: input
+    id: current_url
+    attributes:
+      label: 清单中的链接
+    validations:
+      required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: 变化类型
+      options:
+        - 链接失效或跳转
+        - 提交入口关闭
+        - 免费或付费规则变化
+        - 社区发帖规则变化
+        - 描述不准确
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 最新情况与依据
+      description: 请附官方页面、截图说明或可公开核验的信息。
+    validations:
+      required: true
+  - type: input
+    id: checked_at
+    attributes:
+      label: 发现日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+
