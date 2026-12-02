@@ -60,8 +60,8 @@ for (const [index, channel] of data.channels.entries()) {
   urls.add(channel.url);
 }
 
-if (data.channels.length !== 45) {
-  throw new Error(`expected 45 channels, got ${data.channels.length}`);
+if (data.channels.length !== 46) {
+  throw new Error(`expected 46 channels, got ${data.channels.length}`);
 }
 
 console.log(`Validated ${data.channels.length} channels. Last verified: ${data.last_verified}`);
