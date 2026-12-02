@@ -4,13 +4,13 @@
 
 ![独立开发者把产品带向不同社区](assets/cover.png)
 
-[![Channels](https://img.shields.io/badge/channels-45-f05a28)](#渠道清单)
+[![Channels](https://img.shields.io/badge/channels-46-f05a28)](#渠道清单)
 [![Last verified](https://img.shields.io/badge/last%20verified-2026--08--15-1f6f78)](#核验说明)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-2f4858)](LICENSE)
 
 做出产品只是开始。接下来还要找到第一批愿意体验的人、收集真实反馈、建立长期可搜索的产品页面，并把产品带到真正匹配的社区里。
 
-这份指南不是要求开发者逐个打卡的“流量网站大全”，而是一张可以持续更新的渠道地图。目前收录 **45 个具体渠道与社区入口**，覆盖国内产品社区、内容投稿、开源项目收录、海外发布平台及垂直社区。
+这份指南不是要求开发者逐个打卡的“流量网站大全”，而是一张可以持续更新的渠道地图。目前收录 **46 个具体渠道与社区入口**，覆盖国内产品社区、内容投稿、开源项目收录、海外发布平台及垂直社区。
 
 ## 怎么使用
 
@@ -107,6 +107,7 @@
 | 43 | Fazier | SaaS、AI 工具、独立产品 | 产品发布、长期收录 | 免费 / 付费 | [提交产品](https://fazier.com/submit) |
 | 44 | Firsto | 新产品、SaaS、小型工具 | 产品发布、长期产品页 | 免费 / 付费 | [提交产品](https://firsto.co/projects/submit) |
 | 45 | AppSumo | 成熟 SaaS、商业软件、创业者工具 | 优惠合作、销售获客 | 商业合作 | [申请成为合作伙伴](https://appsumo.com/partner-apply/) |
+| 46 | [BotsTest](https://botstest.com/) | 已公开的机器人产品、开发工具、模型、数据集与评测基准 | 垂直目录收录 | 免费 / 付费 | [提交资源](https://botstest.com/submit/) |
 
 Peerlist Launchpad 和 MicroLaunch 更接近新品发布；Indie Hackers 与 HackerNoon 需要用经验和内容建立信任；OpenAlternative 只适合开源替代品。Fazier、Firsto 的免费方案可能排队或附带条件，AppSumo 则涉及折扣、分成和用户支持，不应被理解为普通的免费曝光渠道。
 
@@ -125,6 +126,7 @@ Peerlist Launchpad 和 MicroLaunch 更接近新品发布；Indie Hackers 与 Hac
 ## 核验说明
 
 - 最近一次集中核验：**2026-08-15**。
+- BotsTest 的首页、提交入口和费用方案单独核验于 **2026-12-02**。
 - “已核验”表示当日可以访问主页、提交页或官方说明，不代表一定通过审核。
 - 部分网站会限制自动访问；这类入口保留在数据文件中并标记为“待复核”。
 - 平台规则、价格和社区政策可能随时变化，正式提交前请再次阅读最新说明。
